@@ -1,0 +1,71 @@
+### Build outputs ###
+target/
+frontend/dist/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Dependency caches ###
+.m2/
+frontend/node_modules/
+frontend/.vite/
+
+### Runtime data and logs ###
+logs/
+flink-checkpoints/
+_tmp/
+*.log
+*.out
+*.err
+startprocess-test*.txt
+
+### Compiled artifacts ###
+*.class
+
+### IDE files ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.jshell-prefs/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### Environment files ###
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+### Office temp files and generated docs ###
+~$*
+docs/*.docx
+ppt/output/
+ppt/preview/
+
+### Local scratch files ###
+CheckDb.java
+CheckDb.class
+HourlyProbe.java
+HourlyProbe.class
+TableFreshness.java
+TableFreshness.class
+TmpDbDump.java
+_check_db.java

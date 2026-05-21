@@ -1,0 +1,19 @@
+{
+  "name": "flink-pro-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:test": "vite --config vite.test.config.js",
+    "build": "vite build",
+    "build:test": "vite build --config vite.test.config.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.8"
+  }
+}
